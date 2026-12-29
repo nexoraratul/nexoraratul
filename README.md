@@ -40,6 +40,7 @@ I build **open-source tools and practical web products** at **Nexodev** — from
 - **Platforms & services:** Vercel, Supabase, Shopify
 
 <img src="assets/divider.svg" width="100%" alt=""/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nexoraratul/nexoraratul/output/github-contribution-grid-snake-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nexoraratul/nexoraratul/output/github-contribution-grid-snake.svg"/><img alt="Contribution snake" src="https://raw.githubusercontent.com/nexoraratul/nexoraratul/output/github-contribution-grid-snake.svg"/></picture>
 
 ## Contact
 
@@ -52,3 +53,4 @@ I build **open-source tools and practical web products** at **Nexodev** — from
 *Open to collaboration on open-source tools and web products.*
 
 </div>
+
