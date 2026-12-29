@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="48" viewBox="0 0 720 48" role="img" aria-label="Developer at Nexodev. Creator of YouTube MCP. Building open-source AI tools.">
+  <style>
+    .line { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 21px; font-weight: 600; fill: #57606a; opacity: 0; }
+    .accent { fill: #d1242f; }
+    .l1 { animation: cycle 12s infinite; }
+    .l2 { animation: cycle 12s infinite; animation-delay: 3s; }
+    .l3 { animation: cycle 12s infinite; animation-delay: 6s; }
+    .l4 { animation: cycle 12s infinite; animation-delay: 9s; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(8px); }
+      4% { opacity: 1; transform: translateY(0); }
+      21% { opacity: 1; transform: translateY(0); }
+      25% { opacity: 0; transform: translateY(-8px); }
+      100% { opacity: 0; }
+    }
+    .cursor { fill: #d1242f; animation: blink 1s step-end infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @media (prefers-color-scheme: dark) { .line { fill: #c9d1d9; } }
+  </style>
+  <text class="line l1" x="360" y="30" text-anchor="middle">Developer at <tspan class="accent">Nexodev</tspan></text>
+  <text class="line l2" x="360" y="30" text-anchor="middle">Creator of <tspan class="accent">YouTube MCP</tspan></text>
+  <text class="line l3" x="360" y="30" text-anchor="middle">Building open-source AI tools</text>
+  <text class="line l4" x="360" y="30" text-anchor="middle">Shipping practical web products</text>
+  <rect class="cursor" x="8" y="14" width="9" height="22" rx="1"/>
+</svg>

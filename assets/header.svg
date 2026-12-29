@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Ratul Ahamed — Nexodev">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#3d0a0e"/>
+      <stop offset="1" stop-color="#d1242f"/>
+      <animate attributeName="x1" values="0;0.15;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.85;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#g)"/>
+  <path d="M0,170 C200,130 400,205 600,170 C800,135 1000,205 1200,165 L1200,220 L0,220 Z" fill="#ffffff" opacity="0.08">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,170 C200,130 400,205 600,170 C800,135 1000,205 1200,165 L1200,220 L0,220 Z;
+              M0,180 C200,205 400,135 600,180 C800,220 1000,140 1200,180 L1200,220 L0,220 Z;
+              M0,170 C200,130 400,205 600,170 C800,135 1000,205 1200,165 L1200,220 L0,220 Z"/>
+  </path>
+  <text x="600" y="92" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Ratul Ahamed</text>
+  <text x="600" y="132" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#ffd7d5">Nexodev · Open-source tools · AI integrations · Web products</text>
+</svg>
